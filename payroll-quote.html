@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gun Pay Tech – Payroll Quote</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div style="width: 100%; font-family: Inter, system-ui, sans-serif; color: #1B2433; background: #FFFFFF">
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="index.html" style="display: flex; flex: 0 1 540px; min-width: 260px"><img src="images/logo.png" alt="Gun Pay Tech – Your Pro 2A Payment Solution" style="width: 100%; max-width: 540px; height: auto"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<a href="tel:+18774486729" style="display: flex; flex-direction: column; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4A5568">Call us anytime</span><span style="font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 700; color: #0F2341; line-height: 1.1">877-4GUNPAY (486729)</span></a>
+<a href="contact.html" style="background: #C8102E; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 8px 18px; border-radius: 4px; font-size: 15px; display: inline-flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25">Upload your CC statement<span style="font-size: 12px; font-weight: 500">for a Cost Comparison</span></a>
+</div>
+</div>
+<nav aria-label="Main" style="background: #0F2341; border-bottom: 4px solid #C8102E">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-size: 15px; font-weight: 600">
+<a href="index.html" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Home</a>
+<a href="payments.html" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Payment Solutions</a>
+<a href="defender-pos.html" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Defender POS</a>
+<a href="payroll.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid #C8102E">Payroll &amp; PEO</a>
+<a href="who-we-serve.html" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Who We Serve</a>
+<a href="about.html" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">About</a>
+</div>
+</nav>
+</header>
+<main id="main">
+
+<section style="background: #0F2341; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
+<p style="margin: 0 0 12px; color: #F2A3AA; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 14px">Payroll &amp; PEO Quote</p>
+<h1 style="margin: 0; font-size: 56px; line-height: 1.05; text-transform: uppercase; max-width: 860px">Get a payroll or PEO quote built around your shop.</h1>
+<p style="margin: 24px 0 0; font-size: 19px; line-height: 1.6; color: #D6DDE8; max-width: 780px">Answer a few quick questions about your team and how you pay them. We'll come back with payroll and PEO options and pricing that fit.</p>
+</div>
+</section>
+
+<section style="background: #F3F5F8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<!-- NOTE: this form does not send anywhere yet. It is meant to go to RFP@gunpaytech.com; connect it to a form service or a Laravel route before launch. -->
+<form data-submit-to="RFP@gunpaytech.com" style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border-radius: 6px; padding: 36px; display: flex; flex-direction: column; gap: 32px">
+<p style="margin: 0; font-size: 14px; color: #4A5568">Fields marked * are required.</p>
+
+<fieldset style="border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<legend style="grid-column: 1 / -1; padding: 0; margin-bottom: 16px; font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; text-transform: uppercase; color: #0F2341">1. Your team</legend>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-emp" style="font-size: 14px; font-weight: 600">Number of employees *</label><select id="q-emp" name="employees" required style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>1–4</option><option>5–9</option><option>10–24</option><option>25–50</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-freq" style="font-size: 14px; font-weight: 600">Pay frequency *</label><select id="q-freq" name="pay_frequency" required style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>Weekly</option><option>Every two weeks (bi-weekly)</option><option>Twice a month (semi-monthly)</option><option>Monthly</option><option>Not sure yet</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-1099" style="font-size: 14px; font-weight: 600">Do you also pay 1099 contractors?</label><select id="q-1099" name="contractors_1099" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>Yes</option><option>No</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-current" style="font-size: 14px; font-weight: 600">How do you run payroll today?</label><select id="q-current" name="current_payroll" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>Payroll service or software</option><option>My accountant</option><option>By hand</option><option>Not running payroll yet</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-ben" style="font-size: 14px; font-weight: 600">Do you offer employee benefits?</label><select id="q-ben" name="benefits" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>Yes, health insurance</option><option>Yes, health plus other benefits (dental, vision, retirement)</option><option>No, but I want to</option><option>No, not right now</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-comp" style="font-size: 14px; font-weight: 600">Do you currently have workers' compensation insurance?</label><select id="q-comp" name="workers_comp" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 10px; font-size: 16px; font-family: inherit; background: #FFFFFF"><option>Select one</option><option>Yes, through an agent, agency or insurance company</option><option>No, I'm exempt or not required to cover my employees</option><option>No, but I'm looking for affordable coverage</option></select></div>
+</fieldset>
+
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+<legend style="padding: 0; margin-bottom: 16px; font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; text-transform: uppercase; color: #0F2341">2. What are you looking for?</legend>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 16px; min-height: 44px"><input type="radio" name="q-type" value="Payroll only" style="width: 20px; height: 20px; accent-color: #C8102E">Payroll only</label>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 16px; min-height: 44px"><input type="radio" name="q-type" value="PEO" style="width: 20px; height: 20px; accent-color: #C8102E">PEO (payroll, workers' compensation insurance, HR and employee benefits)</label>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 16px; min-height: 44px"><input type="radio" name="q-type" value="Not sure" style="width: 20px; height: 20px; accent-color: #C8102E">Not sure, help me decide</label>
+</fieldset>
+
+<fieldset style="border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<legend style="grid-column: 1 / -1; padding: 0; margin-bottom: 16px; font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; text-transform: uppercase; color: #0F2341">3. Contact info</legend>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-name" style="font-size: 14px; font-weight: 600">Name *</label><input id="q-name" name="name" type="text" required autocomplete="name" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-biz" style="font-size: 14px; font-weight: 600">Business name *</label><input id="q-biz" name="business" type="text" required autocomplete="organization" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-phone" style="font-size: 14px; font-weight: 600">Phone *</label><input id="q-phone" name="phone" type="tel" required autocomplete="tel" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-email" style="font-size: 14px; font-weight: 600">Email *</label><input id="q-email" name="email" type="email" required autocomplete="email" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="q-street" style="font-size: 14px; font-weight: 600">Business street address *</label><input id="q-street" name="street" type="text" required autocomplete="street-address" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="q-city" style="font-size: 14px; font-weight: 600">City *</label><input id="q-city" name="city" type="text" required autocomplete="address-level2" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><div style="display: flex; flex-direction: column; gap: 6px"><label for="q-state" style="font-size: 14px; font-weight: 600">State *</label><input id="q-state" name="state" type="text" required autocomplete="address-level1" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div><div style="display: flex; flex-direction: column; gap: 6px"><label for="q-zip" style="font-size: 14px; font-weight: 600">ZIP *</label><input id="q-zip" name="zip" type="text" required inputmode="numeric" autocomplete="postal-code" style="height: 46px; border: 1px solid #B7C1CF; border-radius: 4px; padding: 0 12px; font-size: 16px; font-family: inherit"></div></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="q-notes" style="font-size: 14px; font-weight: 600">Anything we should know?</label><textarea id="q-notes" name="notes" rows="3" style="border: 1px solid #B7C1CF; border-radius: 4px; padding: 12px; font-size: 16px; font-family: inherit"></textarea></div>
+</fieldset>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.5; color: #3A4556; min-height: 44px"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: #C8102E">I agree to be contacted by phone or email by Gun Pay Tech or its payroll and PEO partner about this request. *</label>
+<button type="button" style="height: 56px; background: #C8102E; color: #FFFFFF; border: 0; border-radius: 4px; font-size: 18px; font-weight: 700; font-family: inherit; cursor: pointer">Get My Quote</button>
+<p style="margin: 0; font-size: 14px; color: #4A5568">We'll get back to you within 1 business day. No obligation.</p>
+</div>
+</form>
+<aside style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #0F2341; color: #FFFFFF; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 30px; text-transform: uppercase">Prefer to talk?</h2>
+<a href="tel:+18774486729" style="color: #FFFFFF; font-size: 26px; font-weight: 700; text-decoration: none">877-4GUNPAY</a>
+<span style="color: #D6DDE8">(877-448-6729)</span>
+<a href="mailto:sales@gunpaytech.com" style="color: #FFFFFF">sales@gunpaytech.com</a>
+</div>
+<div style="background: #FFFFFF; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 26px; text-transform: uppercase; color: #0F2341">Also need processing?</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4556">Send us your processing statement for a free, line-by-line comparison.</p>
+<a href="contact.html" style="font-weight: 700; padding: 10px 0">Upload your CC statement for a Cost Comparison</a>
+</div>
+</aside>
+</div>
+</section>
+
+</main>
+<footer style="background: #0B1A31; color: #C9D3E1; font-size: 15px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<strong style="color: #FFFFFF; font-size: 16px">Call Gun Pay Tech anytime</strong>
+<a href="tel:+18774486729" style="color: #FFFFFF; text-decoration: none; font-size: 22px; font-weight: 700">877-4GUNPAY</a>
+<span>(877-448-6729)</span>
+<a href="mailto:sales@gunpaytech.com" style="color: #C9D3E1">sales@gunpaytech.com</a>
+<a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<strong style="color: #FFFFFF; font-size: 16px">Support</strong>
+<span>Processing support: Jupiter Payments, 855-958-7729</span>
+<span>Defender POS support: Defender, 512-996-1458</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<strong style="color: #FFFFFF; font-size: 16px">Explore</strong>
+<a href="payments.html" style="color: #C9D3E1">Payment Solutions</a>
+<a href="defender-pos.html" style="color: #C9D3E1">Defender POS</a>
+<a href="payroll.html" style="color: #C9D3E1">Payroll &amp; PEO</a>
+<a href="who-we-serve.html" style="color: #C9D3E1">Who We Serve</a>
+<a href="about.html" style="color: #C9D3E1">About</a>
+<a href="contact.html" style="color: #C9D3E1">Free Comparison</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #22385C; font-size: 13px; line-height: 1.6; color: #A9B6C9">
+<p style="margin: 0 0 8px">Gun Pay Tech is a DBA of Gun Payment Technologies, Inc., a registered agent of Jupiter Payments, [sponsor bank]. Defender POS is a product of Defender POS. Payroll and PEO services are provided by [provider name].</p>
+<p style="margin: 0">© 2026 Gun Payment Technologies, Inc. All rights reserved.</p>
+<p style="margin: 8px 0 0">Accessibility: We want everyone to be able to use this site. If you have trouble with any part of it, call 877-448-6729 or email <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a> and we'll help.</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
