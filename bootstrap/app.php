@@ -17,10 +17,17 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         // Laravel Cloud terminates HTTPS at its edge and forwards requests, so
-        // trust its forwarded headers to see the real scheme and visitor IP.
-        $middleware->trustProxies(at: '*');
+        // trust its forwarded headers (X-Forwarded-For/-Host/-Port/-Proto) to
+        // see the visitor's real scheme and IP. No trusted-hosts check: the
+        // health probe calls the app by its internal IP.
+        $middleware->trustProxies(at: '*', headers: Request::HEADER_X_FORWARDED_FOR
+            | Request::HEADER_X_FORWARDED_HOST
+            | Request::HEADER_X_FORWARDED_PORT
+            | Request::HEADER_X_FORWARDED_PROTO
+            | Request::HEADER_X_FORWARDED_AWS_ELB);
 
-        // Only HTTPS in production; also sends HSTS.
+        // Sends visitors who arrived over plain HTTP to HTTPS, never /up.
+        // See the class for details.
         $middleware->append(\App\Http\Middleware\SecureHeaders::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
