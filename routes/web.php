@@ -7,8 +7,8 @@ use Illuminate\Support\Facades\Route;
 | Gun Pay Tech website.
 |
 | The pages are plain .html files in /public, which the web server serves
-| directly. These routes add the home page, clean URLs like /payments, and
-| the two form endpoints.
+| directly. These routes give every page a clean URL (/, /payments, …),
+| redirect the old .html addresses to them, and add the two form endpoints.
 |
 | These routes are registered WITHOUT Laravel's "web" middleware group (see
 | bootstrap/app.php): the site has no logins, so no sessions, cookies or
@@ -22,13 +22,23 @@ Route::post('/forms/{form}', [FormSubmissionController::class, 'store'])
     ->whereIn('form', ['statement-review', 'payroll-quote'])
     ->middleware('throttle:forms');
 
-Route::get('/', function () {
-    return response()->file(public_path('index.html'));
-});
+// The site's pages, by clean URL. Each one returns the matching file in /public.
+$pages = [
+    '/' => 'index.html',              // Home
+    '/payments' => 'payments.html',   // Payment Solutions
+    '/defender-pos' => 'defender-pos.html',
+    '/payroll' => 'payroll.html',     // Payroll & PEO
+    '/payroll-quote' => 'payroll-quote.html',
+    '/who-we-serve' => 'who-we-serve.html',
+    '/about' => 'about.html',
+    '/contact' => 'contact.html',     // Free Comparison
+];
 
-Route::get('/{page}', function (string $page) {
-    $file = public_path($page.'.html');
-    abort_unless(is_file($file), 404);
+foreach ($pages as $uri => $file) {
+    Route::get($uri, fn () => response()->file(public_path($file), [
+        'Content-Type' => 'text/html; charset=utf-8',
+    ]));
 
-    return response()->file($file);
-})->where('page', '[a-z0-9\-]+');
+    // Old links and bookmarks such as /about.html (or /index.html) go to the clean URL.
+    Route::get('/'.$file, fn () => redirect($uri, 301));
+}
