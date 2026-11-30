@@ -270,10 +270,36 @@ class FormSubmissionTest extends TestCase
 
     public function test_pages_are_served(): void
     {
-        $this->get('/')->assertOk();
-        $this->get('/contact')->assertOk();
-        $this->get('/payroll-quote')->assertOk();
+        $pages = [
+            '/' => 'Gun Pay Tech – Home',
+            '/payments' => 'Gun Pay Tech – Payment Solutions',
+            '/defender-pos' => 'Gun Pay Tech – Defender POS',
+            '/payroll' => 'Gun Pay Tech – Payroll &amp; PEO',
+            '/payroll-quote' => 'Gun Pay Tech – Payroll Quote',
+            '/who-we-serve' => 'Gun Pay Tech – Who We Serve',
+            '/about' => 'Gun Pay Tech – About',
+            '/contact' => 'Gun Pay Tech – Free Comparison',
+        ];
+        foreach ($pages as $uri => $title) {
+            $response = $this->get($uri)->assertOk();
+            $this->assertStringContainsString("<title>$title</title>", $response->streamedContent() ?: file_get_contents($response->baseResponse->getFile()->getPathname()));
+        }
+
+        $this->get('/about.html')->assertRedirect('/about');
+        $this->get('/index.html')->assertRedirect('/');
         $this->get('/does-not-exist')->assertNotFound();
+    }
+
+    public function test_every_internal_link_points_to_a_route_or_file(): void
+    {
+        foreach (glob(public_path('*.html')) as $page) {
+            preg_match_all('/(?:href|src)="(\/[^"#]*)"/', file_get_contents($page), $m);
+            foreach (array_unique($m[1]) as $link) {
+                $ok = is_file(public_path(ltrim($link, '/'))) || $this->get($link)->isOk();
+                $this->assertTrue($ok, basename($page)." links to $link, which doesn't exist");
+            }
+            $this->assertDoesNotMatchRegularExpression('/href="[a-z0-9-]+\.html"/', file_get_contents($page), basename($page).' still has a relative .html link');
+        }
     }
 
     public function test_prune_deletes_statements_older_than_30_days(): void
