@@ -131,8 +131,6 @@ php artisan test
 
 ## Before launch
 
-- **Fill in placeholders:** `[sponsor bank]` (footer, all pages),
-  `[provider name]` (footer on Payroll pages), and `$[X]` (Defender monthly
-  subscription, Defender POS page).
+- **Fill in placeholder:** `[provider name]` (footer on the Payroll pages).
 - The Defender POS demo/trial buttons play a short ricochet sound on first click.
   Remove the `js-ricochet` class from a button to turn it off.
