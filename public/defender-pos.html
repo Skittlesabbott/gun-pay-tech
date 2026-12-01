@@ -8,27 +8,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script src="/nav.js"></script>
 </head>
 <body>
 <div style="width: 100%; font-family: Inter, system-ui, sans-serif; color: #1B2433; background: #FFFFFF">
 <a href="#main" class="skip-link">Skip to main content</a>
 
 <header style="background: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-<a href="/" style="display: flex; flex: 0 1 540px; min-width: 260px"><img src="/logo.png" alt="Gun Pay Tech – Your Pro 2A Payment Solution" style="width: 100%; max-width: 540px; height: auto"></a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<div class="hdr-top" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="/" class="hdr-logo" style="display: flex; flex: 0 1 540px; min-width: 260px"><img src="/logo.webp" width="1080" height="240" alt="Gun Pay Tech – Your Pro 2A Payment Solution" style="width: 100%; max-width: 540px; height: auto"></a>
+<div class="hdr-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
 <a href="tel:+18774486729" style="display: flex; flex-direction: column; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4A5568">Call us anytime</span><span style="font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 700; color: #0F2341; line-height: 1.1">877-4GUNPAY (486729)</span></a>
 <a href="/contact" style="background: #C8102E; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 8px 18px; border-radius: 4px; font-size: 15px; display: inline-flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25">Upload your CC statement<span style="font-size: 12px; font-weight: 500">for a Cost Comparison</span></a>
 </div>
+<div class="hdr-mobile">
+<a href="tel:+18774486729" class="hdr-call" aria-label="Call 877-4GUNPAY (877-448-6729)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span></a>
+<button type="button" class="hdr-menu" aria-controls="site-nav" aria-expanded="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
 </div>
-<nav aria-label="Main" style="background: #0F2341; border-bottom: 4px solid #C8102E">
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-size: 15px; font-weight: 600">
+</div>
+<nav aria-label="Main" id="site-nav" class="site-nav" style="background: #0F2341; border-bottom: 4px solid #C8102E">
+<div class="nav-links" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-size: 15px; font-weight: 600">
 <a href="/" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Home</a>
 <a href="/payments" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Payment Solutions</a>
 <a href="/defender-pos" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid #C8102E">Defender POS</a>
 <a href="/payroll" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Payroll &amp; PEO</a>
 <a href="/who-we-serve" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Who We Serve</a>
 <a href="/about" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">About</a>
+<a href="/contact" class="nav-cta">Free Cost Comparison</a>
 </div>
 </nav>
 </header>
@@ -37,13 +43,13 @@
 <section style="background: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 999 1 480px; min-width: 0">
-<img src="/defender-logo.png" alt="Defender Point of Sale" style="width: 100%; max-width: 300px; height: auto; display: block; margin-bottom: 28px">
+<img src="/defender-logo.webp" width="800" height="462" alt="Defender Point of Sale" style="width: 100%; max-width: 300px; height: auto; display: block; margin-bottom: 28px">
 <p style="margin: 0 0 12px; color: #B3101F; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 14px">Firearms · Ranges · Archery · Outdoor</p>
 <h1 style="margin: 0; font-size: 56px; line-height: 1.05; text-transform: uppercase; color: #0F2341">The firearms POS, ecommerce &amp; range platform.</h1>
 <p style="margin: 20px 0 0; font-size: 19px; line-height: 1.6; color: #3A4556">Run your store, your range and your website from one system built for the firearms industry. Gun Pay Tech sets it up, moves your data over, trains your staff and connects it to your payment processing.</p>
 </div>
 <div style="flex: 1 1 480px; min-width: 0">
-<img src="/defender-hero.jpg" alt="A gun shop owner ringing up a sale on a Defender POS touchscreen station at the counter" style="width: 100%; height: auto; display: block; border-radius: 6px">
+<img loading="lazy" decoding="async" src="/defender-hero.webp" width="1200" height="800" alt="A gun shop owner ringing up a sale on a Defender POS touchscreen station at the counter" style="width: 100%; height: auto; display: block; border-radius: 6px">
 </div>
 <div style="flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: center">
 <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-wrap: wrap; gap: 16px">
@@ -124,7 +130,7 @@
 </div>
 <div class="span2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
 <div style="background: #FFFFFF; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="/defender-a-series.jpg" alt="Defender A Series Suite on a shop counter: touchscreen station, customer display, 2D scanner, receipt printer, cash drawer, keyboard and card terminal" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="/defender-a-series.webp" width="450" height="343" alt="Defender A Series Suite on a shop counter: touchscreen station, customer display, 2D scanner, receipt printer, cash drawer, keyboard and card terminal" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
 <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="margin: 0; font-size: 26px; text-transform: uppercase; color: #0F2341">Defender A Series Suite</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4556">A full workstation at the counter. Run checkout and handle email, spreadsheets and office work from the same station.</p>
@@ -134,7 +140,7 @@
 </div>
 </div>
 <div style="background: #FFFFFF; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="/defender-m-series.jpg" alt="Defender M Series: a handheld POS tablet in a rugged case being used on the sales floor" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="/defender-m-series.webp" width="800" height="600" alt="Defender M Series: a handheld POS tablet in a rugged case being used on the sales floor" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
 <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
 <h3 style="margin: 0; font-size: 26px; text-transform: uppercase; color: #0F2341">Defender M Series Suite</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4556">A rugged handheld that goes where you sell: on the floor, at pop-up shops and at gun shows. Works alongside an A Series station.</p>
@@ -278,7 +284,7 @@
 <li style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Barlow Condensed', sans-serif; font-size: 44px; font-weight: 700; color: #C8102E; line-height: 1">05</span><span style="font-size: 17px; line-height: 1.4; font-weight: 700; color: #0F2341">Supported after</span><span style="font-size: 15px; line-height: 1.5; color: #3A4556">Defender's specialist team for the system, and Gun Pay Tech anytime.</span></li>
 </ol>
 <div style="flex: 1 1 420px; min-width: 0; background: #0F2341; color: #FFFFFF; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="/defender-happy-owner.jpg" alt="A smiling gun shop owner at his counter pointing to a sale on his Defender POS station" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 35%; display: block">
+<img loading="lazy" decoding="async" src="/defender-happy-owner.webp" width="900" height="900" alt="A smiling gun shop owner at his counter pointing to a sale on his Defender POS station" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 35%; display: block">
 <div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D6DDE8">Defender POS is the most advanced business platform in the industry, and Gun Pay Tech makes upgrading easy. We remove the hardware cost and manage the conversion for you.</p>
 <p style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; color: #FFFFFF">Pull the trigger now!</p>
@@ -306,19 +312,19 @@
 </main>
 <footer style="background: #0B1A31; color: #C9D3E1; font-size: 15px">
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Call Gun Pay Tech anytime</strong>
 <a href="tel:+18774486729" style="color: #FFFFFF; text-decoration: none; font-size: 22px; font-weight: 700">877-4GUNPAY</a>
-<span>(877-448-6729)</span>
+<a href="tel:+18774486729" style="color: #C9D3E1; white-space: nowrap">(877-448-6729)</a>
 <a href="mailto:sales@gunpaytech.com" style="color: #C9D3E1">sales@gunpaytech.com</a>
 <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Support</strong>
-<span>Processing support: Jupiter Payments, 855-958-7729</span>
-<span>Defender POS support: Defender, 512-996-1458</span>
+<span>Processing support: Jupiter Payments, <a href="tel:+18559587729" style="color: #C9D3E1; white-space: nowrap">855-958-7729</a></span>
+<span>Defender POS support: Defender, <a href="tel:+15129961458" style="color: #C9D3E1; white-space: nowrap">512-996-1458</a></span>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Explore</strong>
 <a href="/payments" style="color: #C9D3E1">Payment Solutions</a>
 <a href="/defender-pos" style="color: #C9D3E1">Defender POS</a>
@@ -331,7 +337,7 @@
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #22385C; font-size: 13px; line-height: 1.6; color: #A9B6C9">
 <p style="margin: 0 0 8px">Gun Pay Tech, a DBA of Gun Payment Technologies, Inc., is an independent agent of CJV Holdings, LLC. CJV Holdings, LLC is a registered ISO/MSP of BMO Bank, N.A., Chicago, IL. All merchant accounts are subject to credit approval and bank underwriting. Defender POS is a product of Defender POS.</p>
 <p style="margin: 0">© 2026 Gun Payment Technologies, Inc. All rights reserved.</p>
-<p style="margin: 8px 0 0">Accessibility: We want everyone to be able to use this site. If you have trouble with any part of it, call 877-448-6729 or email <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a> and we'll help.</p>
+<p style="margin: 8px 0 0">Accessibility: We want everyone to be able to use this site. If you have trouble with any part of it, call <a href="tel:+18774486729" style="color: #C9D3E1; white-space: nowrap">877-448-6729</a> or email <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a> and we'll help.</p>
 </div>
 </footer>
 

@@ -8,27 +8,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script src="/nav.js"></script>
 </head>
 <body>
 <div style="width: 100%; font-family: Inter, system-ui, sans-serif; color: #1B2433; background: #FFFFFF">
 <a href="#main" class="skip-link">Skip to main content</a>
 
 <header style="background: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-<a href="/" style="display: flex; flex: 0 1 540px; min-width: 260px"><img src="/logo.png" alt="Gun Pay Tech – Your Pro 2A Payment Solution" style="width: 100%; max-width: 540px; height: auto"></a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<div class="hdr-top" style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="/" class="hdr-logo" style="display: flex; flex: 0 1 540px; min-width: 260px"><img src="/logo.webp" width="1080" height="240" alt="Gun Pay Tech – Your Pro 2A Payment Solution" style="width: 100%; max-width: 540px; height: auto"></a>
+<div class="hdr-actions" style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
 <a href="tel:+18774486729" style="display: flex; flex-direction: column; text-decoration: none"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4A5568">Call us anytime</span><span style="font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 700; color: #0F2341; line-height: 1.1">877-4GUNPAY (486729)</span></a>
 <a href="/contact" style="background: #C8102E; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 8px 18px; border-radius: 4px; font-size: 15px; display: inline-flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25">Upload your CC statement<span style="font-size: 12px; font-weight: 500">for a Cost Comparison</span></a>
 </div>
+<div class="hdr-mobile">
+<a href="tel:+18774486729" class="hdr-call" aria-label="Call 877-4GUNPAY (877-448-6729)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Call</span></a>
+<button type="button" class="hdr-menu" aria-controls="site-nav" aria-expanded="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
 </div>
-<nav aria-label="Main" style="background: #0F2341; border-bottom: 4px solid #C8102E">
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-size: 15px; font-weight: 600">
+</div>
+<nav aria-label="Main" id="site-nav" class="site-nav" style="background: #0F2341; border-bottom: 4px solid #C8102E">
+<div class="nav-links" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 0 32px; font-size: 15px; font-weight: 600">
 <a href="/" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Home</a>
 <a href="/payments" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Payment Solutions</a>
 <a href="/defender-pos" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Defender POS</a>
 <a href="/payroll" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid #C8102E">Payroll &amp; PEO</a>
 <a href="/who-we-serve" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">Who We Serve</a>
 <a href="/about" style="color: #D6DDE8; text-decoration: none; padding: 16px 0 12px; border-bottom: 4px solid transparent">About</a>
+<a href="/contact" class="nav-cta">Free Cost Comparison</a>
 </div>
 </nav>
 </header>
@@ -42,7 +48,7 @@
 <p style="margin: 24px 0 0; font-size: 19px; line-height: 1.6; color: #D6DDE8; max-width: 780px">Your staff need to be paid on time, your payroll taxes need to be filed correctly, and HR paperwork never stops. Available in all 50 states, Gun Pay Tech offers stand-alone payroll or a complete PEO bundle covering payroll, workers' compensation, HR services and employee benefits, all with the same point of contact you already have for processing and POS.</p>
 </div>
 <div style="flex: 1 1 400px; min-width: 0">
-<img src="/payroll-paperwork.jpg" alt="A gun shop owner scratching his head over a stack of payroll paperwork and a calculator" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; display: block">
+<img src="/payroll-paperwork.webp" width="1024" height="1024" alt="A gun shop owner scratching his head over a stack of payroll paperwork and a calculator" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; display: block">
 </div>
 </div>
 </section>
@@ -107,7 +113,7 @@
 <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A4556; max-width: 820px">Whatever brought you here, whether it's payroll headaches, workers' comp costs, HR risk or benefits, a PEO handles all four in one bundled solution.</p>
 </div>
 <div style="flex: 1 1 360px; min-width: 0">
-<img src="/payroll-done.jpg" alt="A relaxed gun shop owner leaning back at his desk next to a note that reads Payroll done" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; display: block">
+<img loading="lazy" decoding="async" src="/payroll-done.webp" width="1024" height="1024" alt="A relaxed gun shop owner leaning back at his desk next to a note that reads Payroll done" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; display: block">
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
@@ -199,19 +205,19 @@
 </main>
 <footer style="background: #0B1A31; color: #C9D3E1; font-size: 15px">
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Call Gun Pay Tech anytime</strong>
 <a href="tel:+18774486729" style="color: #FFFFFF; text-decoration: none; font-size: 22px; font-weight: 700">877-4GUNPAY</a>
-<span>(877-448-6729)</span>
+<a href="tel:+18774486729" style="color: #C9D3E1; white-space: nowrap">(877-448-6729)</a>
 <a href="mailto:sales@gunpaytech.com" style="color: #C9D3E1">sales@gunpaytech.com</a>
 <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Support</strong>
-<span>Processing support: Jupiter Payments, 855-958-7729</span>
-<span>Defender POS support: Defender, 512-996-1458</span>
+<span>Processing support: Jupiter Payments, <a href="tel:+18559587729" style="color: #C9D3E1; white-space: nowrap">855-958-7729</a></span>
+<span>Defender POS support: Defender, <a href="tel:+15129961458" style="color: #C9D3E1; white-space: nowrap">512-996-1458</a></span>
 </div>
-<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="ftr-col" style="display: flex; flex-direction: column; gap: 8px">
 <strong style="color: #FFFFFF; font-size: 16px">Explore</strong>
 <a href="/payments" style="color: #C9D3E1">Payment Solutions</a>
 <a href="/defender-pos" style="color: #C9D3E1">Defender POS</a>
@@ -224,7 +230,7 @@
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #22385C; font-size: 13px; line-height: 1.6; color: #A9B6C9">
 <p style="margin: 0 0 8px">Gun Pay Tech, a DBA of Gun Payment Technologies, Inc., is an independent agent of CJV Holdings, LLC. CJV Holdings, LLC is a registered ISO/MSP of BMO Bank, N.A., Chicago, IL. All merchant accounts are subject to credit approval and bank underwriting. Defender POS is a product of Defender POS. Payroll and PEO services are provided by [provider name].</p>
 <p style="margin: 0">© 2026 Gun Payment Technologies, Inc. All rights reserved.</p>
-<p style="margin: 8px 0 0">Accessibility: We want everyone to be able to use this site. If you have trouble with any part of it, call 877-448-6729 or email <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a> and we'll help.</p>
+<p style="margin: 8px 0 0">Accessibility: We want everyone to be able to use this site. If you have trouble with any part of it, call <a href="tel:+18774486729" style="color: #C9D3E1; white-space: nowrap">877-448-6729</a> or email <a href="mailto:support@gunpaytech.com" style="color: #C9D3E1">support@gunpaytech.com</a> and we'll help.</p>
 </div>
 </footer>
 
