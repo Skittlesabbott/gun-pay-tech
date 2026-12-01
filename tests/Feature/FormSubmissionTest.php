@@ -295,7 +295,8 @@ class FormSubmissionTest extends TestCase
         foreach (glob(public_path('*.html')) as $page) {
             preg_match_all('/(?:href|src)="(\/[^"#]*)"/', file_get_contents($page), $m);
             foreach (array_unique($m[1]) as $link) {
-                $ok = is_file(public_path(ltrim($link, '/'))) || $this->get($link)->isOk();
+                $path = parse_url($link, PHP_URL_PATH); // ignore ?v=2 cache-busting
+                $ok = is_file(public_path(ltrim($path, '/'))) || $this->get($link)->isOk();
                 $this->assertTrue($ok, basename($page)." links to $link, which doesn't exist");
             }
             $this->assertDoesNotMatchRegularExpression('/href="[a-z0-9-]+\.html"/', file_get_contents($page), basename($page).' still has a relative .html link');
