@@ -32,6 +32,7 @@ $pages = [
     '/who-we-serve' => 'who-we-serve.html',
     '/about' => 'about.html',
     '/contact' => 'contact.html',     // Free Comparison
+    '/privacy' => 'privacy.html',     // Privacy Policy
 ];
 
 foreach ($pages as $uri => $file) {
