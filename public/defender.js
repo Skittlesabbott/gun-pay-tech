@@ -3,7 +3,10 @@
   'use strict';
 
   // ---------- "Do you qualify?" calculator ----------
-  var STATION_COST = 2300, HANDHELD_COST = 750, RATE = 0.012, MONTHS = 4;
+  // RATE_BPS: what we earn on card volume, in basis points (120 = 1.2%).
+  // The hardware must pay for itself in strictly LESS than MONTHS months.
+  var STATION_COST = 2300, HANDHELD_COST = 750, RATE_BPS = 120, MONTHS = 4;
+  var RATE = RATE_BPS / 10000;
   var $ = function (id) { return document.getElementById(id); };
   var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
 
@@ -12,7 +15,9 @@
     var m = Number($('q-mseries').value) || 0;
     var vol = Number(String($('q-volume').value).replace(/[^0-9.]/g, '')) || 0;
     var cost = stations * STATION_COST + m * HANDHELD_COST;
-    var need = Math.ceil(cost / (RATE * MONTHS) / 1000) * 1000;
+    // Smallest round $1,000 volume whose earnings over MONTHS months exceed the cost
+    // (integer math, so an exact 4.0-month payback never counts).
+    var need = (Math.floor(cost * 10000 / (RATE_BPS * MONTHS * 1000)) + 1) * 1000;
     var covered = vol >= need ? cost : Math.min(cost, vol * RATE * MONTHS);
     var pct = cost ? Math.floor(covered / cost * 100) : 0;
 
