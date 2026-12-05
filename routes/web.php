@@ -39,6 +39,9 @@ $pages = [
 foreach ($pages as $uri => $file) {
     Route::get($uri, fn () => response()->file(public_path($file), [
         'Content-Type' => 'text/html; charset=utf-8',
+        // Pages change often: browsers and the edge network must check for a
+        // newer version on every visit (images, CSS and JS still cache normally).
+        'Cache-Control' => 'no-cache, must-revalidate',
     ]));
 
     // Old links and bookmarks such as /about.html (or /index.html) go to the clean URL.
