@@ -29,6 +29,7 @@ $pages = [
     '/defender-pos' => 'defender-pos.html',
     '/payroll' => 'payroll.html',     // Payroll & PEO
     '/payroll-quote' => 'payroll-quote.html',
+    '/it-security' => 'it-security.html', // IT & Security (My IT Masters)
     '/who-we-serve' => 'who-we-serve.html',
     '/about' => 'about.html',
     '/contact' => 'contact.html',     // Free Comparison
