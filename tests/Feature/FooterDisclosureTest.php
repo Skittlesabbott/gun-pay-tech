@@ -16,4 +16,11 @@ class FooterDisclosureTest extends TestCase
             );
         }
     }
+
+    public function test_no_page_has_a_placeholder_provider_name(): void
+    {
+        foreach (glob(public_path('*.html')) as $file) {
+            $this->assertStringNotContainsString('[provider name]', file_get_contents($file), basename($file));
+        }
+    }
 }
